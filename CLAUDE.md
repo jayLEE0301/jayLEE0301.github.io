@@ -28,7 +28,8 @@ python3 -m http.server 8000
 index.html          # Main portfolio page (single-page layout)
 stylesheet.css      # Global styles for main page
 images/             # Profile photos, logos, project demos
-data/               # PDF resume
+data/               # PDF resume (data/sjlee_CV_final.pdf is built from cv_builder/)
+cv_builder/         # LaTeX source of the CV; run cv_builder/build.sh to rebuild the PDF
 scripts/            # Maintenance scripts (not part of the served site)
 .github/workflows/  # Scheduled jobs
 vq-bet/             # VQ-BeT research project sub-site
